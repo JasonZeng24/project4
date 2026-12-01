@@ -22806,7 +22806,7 @@ var default_code = "fn draw(shape_slider: Int) -> List(Path) {\n  let grin = 20 
 var new_drawing_value = "__new__";
 var public_url = "https://jasonzeng24.github.io/project4/";
 var include_app_in_gallery = true;
-var video_url = "";
+var video_url = "https://drive.google.com/file/d/1dXslqj2eppn8n-YO5iJF3nLlkluRe8lV/view?usp=sharing";
 var include_video_in_gallery = false;
 function mount_editor(epoch, source) {
   return mount2(source, (text4) => {
@@ -23398,10 +23398,10 @@ function main() {
       "Pattern match failed, no pattern matched the value.",
       {
         value: $,
-        start: 14240,
-        end: 14289,
-        pattern_start: 14251,
-        pattern_end: 14256
+        start: 14322,
+        end: 14371,
+        pattern_start: 14333,
+        pattern_end: 14338
       }
     );
   }
